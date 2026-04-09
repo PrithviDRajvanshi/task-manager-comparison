@@ -28,6 +28,7 @@ Same feature set. Same result. Different tools.
 - **Landing page**: https://PrithviDRajvanshi.github.io/task-manager-comparison/
 - **Vibe version** (Nova Task): https://PrithviDRajvanshi.github.io/task-manager-comparison/vibe-version/
 - **Pair version** (Flux): https://PrithviDRajvanshi.github.io/task-manager-comparison/pair-version/
+- **Refactored version** (Flux Clean): https://PrithviDRajvanshi.github.io/task-manager-comparison/pair-version/ (same deployment, improved code)
 
 ---
 
@@ -90,6 +91,31 @@ Same feature set. Same result. Different tools.
     ├── vibe-version/        # Built output
     └── pair-version/        # Static files (no build needed)
 ```
+
+---
+
+## 🔧 Code Refactoring
+
+The pair version underwent a comprehensive refactoring following clean code principles:
+
+### Refactoring Summary
+- **Variable Renaming**: Replaced abbreviated DOM references (`dom.form` → `dom.taskForm`) and generic names (`STORAGE_KEY` → `TASKS_STORAGE_KEY`)
+- **Function Splitting**: Broke down the monolithic `render()` function into focused single-responsibility functions
+- **Modular Organization**: Restructured code into clear modules (CONFIG, STATE, STORAGE, TASK_OPERATIONS, UI_RENDERING, etc.)
+- **Configuration Centralization**: Moved all hardcoded values to a centralized CONFIG object
+- **Inline Comments**: Added explanatory comments for non-obvious logic and design decisions
+
+### Files Added
+- `AUDIT.md` - Pre-refactor analysis of code issues
+- `CHANGES.md` - Detailed documentation of all refactoring decisions
+
+### Impact
+- **Maintainability**: Modular structure makes code easier to navigate and modify
+- **Readability**: Descriptive variable names and inline comments improve code comprehension
+- **Testability**: Single-responsibility functions are easier to unit test
+- **Consistency**: Centralized configuration prevents magic numbers and hardcoded values
+
+See `CHANGES.md` for complete documentation of all decisions made during the refactoring process.
 
 ---
 
